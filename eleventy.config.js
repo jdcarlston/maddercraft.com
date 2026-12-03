@@ -54,6 +54,29 @@ module.exports = function (eleventyConfig) {
     new Date(d).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }));
   eleventyConfig.addFilter("year", (d) => new Date(d).getUTCFullYear());
 
+  // A page's own words for search results and link previews, used when it has no `description`.
+  // Poems: "Title", a poem by Roz Madder: its opening lines. Essays and other pages: the opening sentences.
+  // Kept under about 155 characters, cut at a word, so search engines show it whole.
+  eleventyConfig.addFilter("autoDescription", (raw, category, title) => {
+    const text = String(raw || "")
+      .replace(/<!--[\s\S]*?-->/g, " ")
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")          // pictures
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")         // links keep their words
+      .replace(/<[^>]+>/g, " ")                          // html
+      .replace(/\{[{%][\s\S]*?[%}]\}/g, " ")            // template tags
+      .replace(/^\s*(#+|>|[-*+]\s|\d+\.\s)/gm, "")       // headings, quotes, list marks
+      .replace(/^\s*([-*_]\s*){3,}$/gm, "")               // dividers
+      .replace(/[*_`~]/g, "");
+    const lines = text.split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+    if (!lines.length) return "";
+    const fit = (s, max = 155) => (s.length <= max ? s : s.slice(0, s.lastIndexOf(" ", max - 1)).replace(/[,;:.\s]+$/, "") + "…");
+    if (category === "poetry") {
+      const lead = `“${title}”, a poem by Roz Madder: `;
+      return fit(lead + lines.slice(0, 6).join(" / "));
+    }
+    return fit(lines.join(" "));
+  });
+
   // First few lines of a poem's text, for previews.
   eleventyConfig.addFilter("openingLines", (html, n = 2) => {
     const text = String(html || "")

@@ -22,7 +22,7 @@ module.exports = {
   // Before turning this on, run `npm run media:images` and upload the `images` folder it makes
   // (in maddercraft-media-upload) to the bucket. See scripts/export-images.js.
   imagesFromMedia: true,
-  description: "Visual art, music, poetry and ritual.",
+  description: "Madder Craft is the art, music, poetry and ritual work of JD Carlston, an artist and ritualist in Salt Lake City.",
   year: new Date().getFullYear(),
   // The main menu and footer links live in _data/menu.yml, so they can be edited in /admin.
   nav: menu.nav,

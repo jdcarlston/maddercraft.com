@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if title and title != site.name %}{{ title }} · {% endif %}{{ site.name }}</title>
-<meta name="description" content="{{ description or site.description }}">
+{%- set metaDescription = description or ((page.rawInput | autoDescription(category, title)) if page.inputPath.endsWith(".md")) or site.description %}
+<meta name="description" content="{{ metaDescription }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:title" content="{{ title or site.name }}">
-<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:description" content="{{ metaDescription }}">
 {# The picture shown when a link is shared. share.jpg is 1200x630, the standard preview size, with the whole
    Pleromic Nursery art in the middle so nothing important gets cropped. A page can set its own with `ogImage`. #}
 <meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/img/share.jpg' }}">
