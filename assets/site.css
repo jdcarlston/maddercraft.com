@@ -144,7 +144,7 @@ a:focus-visible, button:focus-visible, .row:focus-visible { outline: 2px solid v
 }
 .tile { position: relative; flex: 0 0 calc(var(--h) * var(--w)); height: var(--h); margin: 0; scroll-snap-align: start; background: var(--paper); overflow: hidden; }
 .tile img { width: 100%; height: 100%; object-fit: cover; }
-.tile figcaption, .gallery__item figcaption, .release figcaption, .project-card__caption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 48px 18px 16px; background: linear-gradient(180deg, rgba(46,16,24,0) 0%, rgba(46,16,24,0.9) 100%); }
+.tile figcaption, .gallery__item figcaption, .release figcaption, .project-card__caption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 48px 18px 16px; background: linear-gradient(180deg, rgba(46,16,24,0) 0%, rgba(46,16,24,0.6) 45%, rgba(46,16,24,0.95) 100%); }
 .tile__title { font-style: italic; font-size: 21px; color: var(--ink); }
 .tile__note { font-family: var(--caps); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--madder); }
 
@@ -152,12 +152,13 @@ a:focus-visible, button:focus-visible, .row:focus-visible { outline: 2px solid v
 .feature { display: flex; flex-wrap: wrap; gap: 48px 72px; }
 .feature__text { flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px; }
 .feature__lines { font-size: 26px; line-height: 1.55; margin: 0; white-space: pre-line; }
-/* Home page feature photos in a gilded frame: a plum mat inside thin gold, then rings of plum, pink and gold
-   with a soft gold glow. The frame fits the photo, so the whole picture shows (nothing is cropped). */
-.feature__img { flex: 1 1 380px; align-self: center; position: relative; padding: 14px; background: var(--paper); border: 1px solid var(--gold);
-  box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--rose), 0 0 0 7px var(--gold), 0 0 24px rgba(201, 164, 106, 0.35); }
-.feature__img img { width: 100%; height: auto; border: 1px solid var(--gold); }
+/* Home page feature photos in a gilded frame: a plum mat edged in bronze, then rose and blush rings,
+   matching the art nouveau edges. The frame fits the photo, so the whole picture shows (nothing is cropped). */
+.feature__img { flex: 1 1 380px; align-self: center; position: relative; padding: 14px; background: var(--paper); border: 3px solid var(--frame-bronze);
+  box-shadow: var(--frame-rings); }
+.feature__img img { width: 100%; height: auto; border: 1px solid var(--frame-bronze); }
 .feature--now { align-items: center; } /* center the text beside the framed photo */
+
 .cards { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 56px; }
 .cards--selected { margin-top: 8px; margin-bottom: 24px; } /* the selected poems, right under their heading */
 .card { flex: 1 1 240px; display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid var(--rose); }
@@ -183,7 +184,7 @@ a:focus-visible, button:focus-visible, .row:focus-visible { outline: 2px solid v
 .slider__track::-webkit-scrollbar { display: none; }
 .slider__slide { position: relative; flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
 .slider__slide img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.slider__slide figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 48px 18px 16px; background: linear-gradient(180deg, rgba(46,16,24,0) 0%, rgba(46,16,24,0.9) 100%); }
+.slider__slide figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 48px 18px 16px; background: linear-gradient(180deg, rgba(46,16,24,0) 0%, rgba(46,16,24,0.6) 45%, rgba(46,16,24,0.95) 100%); }
 .slider__controls { display: flex; align-items: center; justify-content: center; gap: 20px; margin-top: 16px; }
 .slider__btn { width: 44px; height: 44px; border: 1px solid var(--gold); border-radius: 50%; background: transparent; color: var(--gold); font-size: 26px; line-height: 1; cursor: pointer; transition: background 0.2s, color 0.2s; }
 .slider__btn:hover, .slider__btn:focus-visible { background: var(--gold); color: var(--iron); }
@@ -364,8 +365,9 @@ a:focus-visible, button:focus-visible, .row:focus-visible { outline: 2px solid v
 .credit { color: var(--muted); }
 .credit a { color: var(--gold); }
 .photo-credit { display: block; margin-top: 8px; }
-/* On the home page feature photos, the credit lies over the bottom of the photo on a dark band, inside the frame. */
-.feature__img .photo-credit { position: absolute; left: 15px; right: 15px; bottom: 15px; z-index: 1; margin: 0; padding: 8px 14px; background: rgba(0, 0, 0, 0.6); color: #e8e0d4; }
+/* On the home page feature photos, the credit lies over the bottom of the photo on a soft fade, inside the frame. */
+.feature__img .photo-credit { position: absolute; left: 18px; right: 18px; bottom: 18px; z-index: 1; margin: 0; padding: 44px 16px 12px;
+  background: linear-gradient(180deg, rgba(46,16,24,0) 0%, rgba(46,16,24,0.6) 45%, rgba(46,16,24,0.95) 100%); color: #e8e0d4; } /* the same soft fade as the artwork titles */
 .credit--foot { padding-bottom: 64px; text-align: center; }
 
 /* ---------- Art nouveau frame ----------
@@ -503,3 +505,48 @@ a:focus-visible, button:focus-visible, .row:focus-visible { outline: 2px solid v
 .work__way:hover { border-color: var(--gold); }
 .work__heading { font-family: var(--display); -webkit-text-stroke: 0.035em currentColor; font-size: 28px; line-height: 1.1; color: var(--gold); }
 .work__for { color: var(--muted); font-size: 17px; }
+
+/* ---------- Gilded frame on every photo ----------
+   The same frame as the home page feature photos: a plum mat edged in heavy bronze, then rings of rose and
+   blush with a faint glow, matching the art nouveau edges. Change the look here and it changes everywhere.
+   It sits at the end of this file so it wins over the earlier image rules.
+   --mat is the width of the plum mat; small tiles use a narrower one so the photo still leads. */
+:root {
+  /* Colors and order match the art nouveau edges (assets/img/ornament/frame-run.svg): from the photo out,
+     a heavy bronze line, then rose, then a fine blush line, with a faint blush glow. */
+  --frame-bronze: #855438;
+  --frame-rings: 0 0 0 4px var(--bg), 0 0 0 5px var(--rose), 0 0 0 9px var(--bg), 0 0 0 10px var(--madder), 0 0 22px rgba(242, 167, 190, 0.22);
+}
+
+/* 1. Photos that keep their own shape (gallery, art, bio, essays, poems, performances): the frame goes on the
+      picture itself. The inner bronze line is an outline pulled in to the edge of the photo. */
+.gallery__item img, .bio__photo img, .poem img, .prose img, .performances img {
+  --mat: 14px;
+  padding: var(--mat); background: var(--paper); border: 3px solid var(--frame-bronze);
+  outline: 1px solid var(--frame-bronze); outline-offset: calc(-1 * var(--mat) - 4px);
+  box-shadow: var(--frame-rings);
+}
+.performances img { --mat: 10px; }
+.gallery__item { background: none; }
+.gallery__item figcaption { left: 17px; right: 17px; bottom: 17px; }   /* keep captions and credits on the photo, inside the mat */
+.gallery { column-gap: 44px; }
+.gallery__item { margin-bottom: 44px; }
+
+/* 2. Photos in fixed-size boxes (scrolling rows, album covers, project cards): the frame goes on the box,
+      and the photo fills it inside the mat. */
+.tile, .release, .project-card {
+  --mat: 8px;
+  padding: var(--mat); background: var(--paper); border: 3px solid var(--frame-bronze); box-shadow: var(--frame-rings); overflow: visible;
+}
+.tile img, .release img, .project-card img { border: 1px solid var(--frame-bronze); }
+.tile > a, .release > a { display: block; height: 100%; }
+.project-card { overflow: hidden; } /* keeps the hover zoom inside the frame; the rings sit outside, so they still show */
+.tile figcaption, .release figcaption, .project-card__caption { left: calc(var(--mat) + 3px); right: calc(var(--mat) + 3px); bottom: calc(var(--mat) + 3px); }
+.row { gap: 40px; padding-top: 20px; padding-bottom: 32px; }
+.releases, .project-cards { gap: 44px; }
+
+/* 3. The photo slider: the rings go on the window, and each photo sits on the plum mat inside it. */
+.slider__track { border: 3px solid var(--frame-bronze); box-shadow: var(--frame-rings); }
+.slider__slide { padding: 14px; }
+.slider__slide img { border: 1px solid var(--frame-bronze); }
+.slider__slide figcaption { left: 15px; right: 15px; bottom: 15px; }
