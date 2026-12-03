@@ -4,3 +4,4 @@ _site/
 .netlify/
 _to_delete/
 .wtmp/
+.indexnow-last-sitemap.json

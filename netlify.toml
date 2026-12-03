@@ -44,3 +44,10 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Tell Bing and other IndexNow search engines about new or changed pages after each production deploy.
+[[plugins]]
+  package = "./netlify-plugins/indexnow"
+  [plugins.inputs]
+    key = "0f29c8a99fc6e71743a9305e086cb9a6"
+    host = "www.maddercraft.com"
