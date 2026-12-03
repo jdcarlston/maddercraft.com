@@ -207,7 +207,6 @@ collections:
         fields:
           - { name: band, label: Band name, widget: string }
           - { name: intro, label: Intro (Music page and home page), widget: text }
-          - { name: listen, label: SoundCloud link, widget: string }
           - name: releases
             label: Releases
             widget: list
