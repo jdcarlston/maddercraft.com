@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Goddess", "Rape", "Resistance Poetry", "Environment"]
 medium_url: https://medium.com/@rozmadder/kali-maa-cfc60c94de5e
 ---
 
-![](/writing/images/kali-maa/01-0-z7_0UsmwJABM5k-p.jpg)
+![A statue of the goddess Kali with blue skin, a red tongue and raised arms](/writing/images/kali-maa/01-0-z7_0UsmwJABM5k-p.jpg)
 
 * * *
 

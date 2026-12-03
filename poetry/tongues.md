@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Violence", "Abuse", "Love", "Resistance Poetry"]
 medium_url: https://medium.com/@rozmadder/tongues-1ced40fb911c
 ---
 
-![](/writing/images/tongues/01-0-Jxs2fFnbmFkiw8um.jpg)
+![Close-up of an open mouth with the tongue out](/writing/images/tongues/01-0-Jxs2fFnbmFkiw8um.jpg)
 
 * * *
 

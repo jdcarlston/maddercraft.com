@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/ahh-noo-97f76fdcba1b
 ---
 
-![](/writing/images/ahh-noo/01-1-w9pXP_-epGfR80rvmLIIVw.jpeg)
+![Close-up of a soft blanket patterned in blue, gold and cream swirls, bunched on a bed](/writing/images/ahh-noo/01-1-w9pXP_-epGfR80rvmLIIVw.jpeg)
 
 * * *
 

@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/plumbum-8ffd999eca
 ---
 
-![](/writing/images/plumbum/01-1-TXyzQp35Qh-09PPNIhvhww.jpeg)
+![A modern stained-glass window in bold red, blue and yellow panes](/writing/images/plumbum/01-1-TXyzQp35Qh-09PPNIhvhww.jpeg)
 
 * * *
 

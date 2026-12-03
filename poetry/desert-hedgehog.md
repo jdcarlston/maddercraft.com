@@ -7,7 +7,7 @@ medium_tags: ["Poem", "Hedgehog"]
 medium_url: https://medium.com/@rozmadder/desert-hedgehog-9f35bd8cc935
 ---
 
-![](/writing/images/desert-hedgehog/01-0-4n1swr1H-zP8RKqu.png)
+![Black and white woodcut-style drawing of a hedgehog](/writing/images/desert-hedgehog/01-0-4n1swr1H-zP8RKqu.png)
 
 * * *
 

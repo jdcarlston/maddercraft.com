@@ -37,9 +37,9 @@ They sought education, they were physically and socially active. They worked har
 ![Pete was a Navy Commander and University Coach that worked on submarine strategy and physical training. Eleanor was a teacher and a medical technologist that worked for the Manhatten Project (unbeknownst to her until later). She was also a dedicated volunteer for the Shrine Children’s Hospitals and Daughters of the Nile, crowned as a Supreme Queen of that organization.](/writing/images/this-is-wealth/02-1-64sOD3l9xI2URqsEwENxPQ.png)
 *Pete was a Navy Commander and University Coach that worked on submarine strategy and physical training. Eleanor was a teacher and a medical technologist that worked for the Manhatten Project (unbeknownst to her until later). She was also a dedicated volunteer for the Shrine Children’s Hospitals and Daughters of the Nile, crowned as a Supreme Queen of that organization.*
 
-![](/writing/images/this-is-wealth/03-0-hjQsH2IjFSsLDzPQ.jpg)
+![A vintage photo of older women in formal dresses, some wearing crowns](/writing/images/this-is-wealth/03-0-hjQsH2IjFSsLDzPQ.jpg)
 
-![](/writing/images/this-is-wealth/04-0-aRkASL-tbmzCUN8G.jpg)
+![Black-and-white photo of two men shaking hands at an event, one holding a microphone](/writing/images/this-is-wealth/04-0-aRkASL-tbmzCUN8G.jpg)
 
 * * *
 
@@ -157,6 +157,6 @@ I’m a Fool for your pageantry
 
 * * *
 
-![](/writing/images/this-is-wealth/05-1-XHTxRJJq6JIWpT_p68VUGQ.jpeg)
+![A woman posing as The Fool from the tarot, with a small dog, in front of a painted yellow backdrop](/writing/images/this-is-wealth/05-1-XHTxRJJq6JIWpT_p68VUGQ.jpeg)
 
-![](/writing/images/this-is-wealth/06-0-Or4jGZ_IVLfHMRsu.jpg)
+![Fireworks sparkling low over a field at night](/writing/images/this-is-wealth/06-0-Or4jGZ_IVLfHMRsu.jpg)

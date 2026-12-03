@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/heart-strings-d88f7a4a9cc
 ---
 
-![](/writing/images/heart-strings/01-1-Kn-BzStQiqJos3YYYlyZaw.jpeg)
+![The heart strings, white tendons inside a human heart, with a caption about how they can break](/writing/images/heart-strings/01-1-Kn-BzStQiqJos3YYYlyZaw.jpeg)
 
 * * *
 

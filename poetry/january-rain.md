@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/january-rain-f404b1504748
 ---
 
-![](/writing/images/january-rain/01-1-_PDtFJlbTuWxCs1rcSSDQg.jpeg)
+![A dried leaf lying on wet black asphalt](/writing/images/january-rain/01-1-_PDtFJlbTuWxCs1rcSSDQg.jpeg)
 
 * * *
 

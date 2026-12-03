@@ -7,7 +7,7 @@ medium_tags: ["Mountains", "Poetry", "Snowbird", "Escape", "Nature"]
 medium_url: https://medium.com/@rozmadder/snowbird-4c57f0f0739f
 ---
 
-![](/writing/images/snowbird/01-1-5yW9lwM0SqcITCDeydPmMQ.jpeg)
+![Watercolor of a snowy mountain peak above green and brown slopes](/writing/images/snowbird/01-1-5yW9lwM0SqcITCDeydPmMQ.jpeg)
 
 * * *
 

@@ -9,7 +9,7 @@ medium_tags: ["Winter Solstice", "Poetry", "Christmas", "Yule", "Hymn"]
 medium_url: https://medium.com/@rozmadder/winter-kind-da8e37a16491
 ---
 
-![](/writing/images/winter-kind/01-1-AFOziXN51bAg4me0NbodUw.jpeg)
+![Pen-and-ink drawing of a bird with finely detailed feathers](/writing/images/winter-kind/01-1-AFOziXN51bAg4me0NbodUw.jpeg)
 
 * * *
 

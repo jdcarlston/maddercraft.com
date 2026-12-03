@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "True Love", "North Star", "Finding Love"]
 medium_url: https://medium.com/@rozmadder/north-star-9590eb860e7a
 ---
 
-![](/writing/images/north-star/01-0-o8zqH9462fC1Y8zG.jpg)
+![Green northern lights over a still lake under a starry sky](/writing/images/north-star/01-0-o8zqH9462fC1Y8zG.jpg)
 
 * * *
 

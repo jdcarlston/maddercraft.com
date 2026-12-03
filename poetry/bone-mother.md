@@ -8,7 +8,7 @@ medium_tags: ["Interdimensional", "Xlowncore", "Old Mother Hubbard", "Poetry", "
 medium_url: https://medium.com/@rozmadder/bone-mother-a30323628ed9
 ---
 
-![](/writing/images/bone-mother/01-1-F24_7ko39RakpZ5-pDWMHw.png)
+![Album cover reading Rose Madder in runic-style letters over Bone Mother, with a pair of eyes beneath](/writing/images/bone-mother/01-1-F24_7ko39RakpZ5-pDWMHw.png)
 
 * * *
 

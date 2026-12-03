@@ -7,7 +7,7 @@ medium_tags: ["Values And Principles", "Circle Of Compassion", "Building Underst
 medium_url: https://medium.com/@rozmadder/gradients-in-value-and-principle-aa8e01560fa2
 ---
 
-![](/writing/images/gradients-in-value-and-principle/01-0-lQdoOQ_VvLQ9dCQB.jpg)
+![Colored dots arranged like a color wheel, shading from bright to dark](/writing/images/gradients-in-value-and-principle/01-0-lQdoOQ_VvLQ9dCQB.jpg)
 
 * * *
 

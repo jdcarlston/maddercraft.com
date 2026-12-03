@@ -7,7 +7,7 @@ medium_tags: ["Politics", "Nuclear Power", "Emotional Outbursts"]
 medium_url: https://medium.com/@rozmadder/toxic-e07017675a82
 ---
 
-![](/writing/images/toxic/01-0-wRIDP6itCvc2z3Yl.jpg)
+![Steam billowing from nuclear cooling towers](/writing/images/toxic/01-0-wRIDP6itCvc2z3Yl.jpg)
 
 * * *
 

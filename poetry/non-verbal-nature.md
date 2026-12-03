@@ -7,7 +7,7 @@ medium_tags: ["Nature", "Sickness", "Caring", "Empathy", "Poetry"]
 medium_url: https://medium.com/@rozmadder/non-verbal-nature-cae66be64422
 ---
 
-![](/writing/images/non-verbal-nature/01-1-FXkVq5BkbG8u5KLJCPGD8Q.jpeg)
+![Close-up of a septum ring in a nose](/writing/images/non-verbal-nature/01-1-FXkVq5BkbG8u5KLJCPGD8Q.jpeg)
 
 * * *
 

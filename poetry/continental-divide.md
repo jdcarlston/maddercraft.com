@@ -7,7 +7,7 @@ medium_tags: ["Travel", "Water", "Resistance Poetry", "Poetry", "Politics"]
 medium_url: https://medium.com/@rozmadder/continental-divide-b8f7106ea195
 ---
 
-![](/writing/images/continental-divide/01-0-fvxYpQGh5olSnW64.jpg)
+![The Loveland Pass sign marking the Continental Divide at 11,990 feet](/writing/images/continental-divide/01-0-fvxYpQGh5olSnW64.jpg)
 
 * * *
 

@@ -7,7 +7,7 @@ medium_tags: ["True Love", "Meaning Of Life", "Morality", "Knife Fight", "Head O
 medium_url: https://medium.com/@rozmadder/fallen-leaves-9e29e0e17240
 ---
 
-![](/writing/images/fallen-leaves/01-1-TFuEuENEtA0QCMsMzRVuSg.jpeg)
+![Colored-pencil drawing of flowing, flame-like ribbons in red, orange, blue and green](/writing/images/fallen-leaves/01-1-TFuEuENEtA0QCMsMzRVuSg.jpeg)
 
 * * *
 

@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Symphony", "String Instruments", "Light And Sound", "St
 medium_url: https://medium.com/@rozmadder/amber-magic-4d3ae60b2889
 ---
 
-![](/writing/images/amber-magic/01-0-i7cke0w5iuYeBZRa.jpg)
+![Glowing amber with small insects trapped inside, lit orange and gold from behind](/writing/images/amber-magic/01-0-i7cke0w5iuYeBZRa.jpg)
 
 * * *
 

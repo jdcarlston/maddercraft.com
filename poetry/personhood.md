@@ -11,7 +11,7 @@ the warmth of homemade soup on a cold day dawnlight breaking through the clouds 
 
 * * *
 
-![](/writing/images/personhood/01-1-71m7pRO-O0meJy7WnRGQ-A.jpeg)
+![Mixed-media collage with portraits of a man and a woman, old family photos, a rose and the symbol for radon](/writing/images/personhood/01-1-71m7pRO-O0meJy7WnRGQ-A.jpeg)
 
 * * *
 

@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/rhomboid-rainbow-pink-parallelogram-sunset-and-the-glowing-sky-lake-e7be9c8ab453
 ---
 
-![](/writing/images/rhomboid-rainbow-pink-parallelogram-sunset-and-the-glowing-sky-lake/01-1-I0pEwsKtk2JcvCUNaqcbJw.jpeg)
+![A highway at dusk through a windshield, with a thin line of sunset on the horizon](/writing/images/rhomboid-rainbow-pink-parallelogram-sunset-and-the-glowing-sky-lake/01-1-I0pEwsKtk2JcvCUNaqcbJw.jpeg)
 
 * * *
 
@@ -79,4 +79,4 @@ The Way
 *06/2019*
 *No pictures will ever do it justice.*
 
-![](/writing/images/rhomboid-rainbow-pink-parallelogram-sunset-and-the-glowing-sky-lake/02-1-SCNO26ZEwN2TfLmeKJIl0w.jpeg)
+![A small rainbow glowing in a pink-gray evening sky](/writing/images/rhomboid-rainbow-pink-parallelogram-sunset-and-the-glowing-sky-lake/02-1-SCNO26ZEwN2TfLmeKJIl0w.jpeg)

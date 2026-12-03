@@ -7,7 +7,7 @@ medium_tags: ["Gun Violence", "Terrorism", "Mass Shootings", "Toxic Masculinity"
 medium_url: https://medium.com/@rozmadder/cowboy-luncheon-c70c53563c51
 ---
 
-![](/writing/images/cowboy-luncheon/01-0-jsuPjoDd4a011tY7.jpg)
+![A pistol lying in the grass beside a dirt path](/writing/images/cowboy-luncheon/01-0-jsuPjoDd4a011tY7.jpg)
 
 * * *
 

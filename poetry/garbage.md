@@ -58,7 +58,7 @@ from the fits that dont fit within this kith and kin life
 
 *07042025*
 
-![](/writing/images/garbage/01-1-7_b3KsqG-iMAl3R1T_le2Q.jpeg)
+![A parchment page titled The Mystic's Way of Restoring Harmony, with three sections of counsel](/writing/images/garbage/01-1-7_b3KsqG-iMAl3R1T_le2Q.jpeg)
 
 * * *
 

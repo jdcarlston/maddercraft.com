@@ -7,7 +7,7 @@ medium_tags: ["Existentialism", "Consciousness", "Love", "Poem", "Who Am I"]
 medium_url: https://medium.com/@rozmadder/iama-c9123aa457a7
 ---
 
-![](/writing/images/iama/01-0-ajL__PFe9BgYCc7O.jpg)
+![Sparks streaking through the dark in a long exposure](/writing/images/iama/01-0-ajL__PFe9BgYCc7O.jpg)
 
 * * *
 

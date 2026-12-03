@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Depression", "Love", "Religion", "Outdoors"]
 medium_url: https://medium.com/@rozmadder/autumn-heart-4d51893f225a
 ---
 
-![](/writing/images/autumn-heart/01-1-aw_naOSj-FNt5r93syss9A.jpeg)
+![Sunset over autumn trees seen through a window, with a hanging Moroccan lantern](/writing/images/autumn-heart/01-1-aw_naOSj-FNt5r93syss9A.jpeg)
 
 * * *
 
@@ -35,4 +35,4 @@ like acorn teacups in the rain
 
 * * *
 
-![](/writing/images/autumn-heart/02-1-NLOdPic7hJmZSLxEBprEhw.jpeg)
+![An autumn tree on a hillside at dusk, with valley lights below](/writing/images/autumn-heart/02-1-NLOdPic7hJmZSLxEBprEhw.jpeg)

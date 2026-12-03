@@ -9,7 +9,7 @@ medium_tags: ["Poetry", "Leaving", "Divorce", "Poem", "Leave"]
 medium_url: https://medium.com/@rozmadder/she-leaves-90b3e1430c33
 ---
 
-![](/writing/images/she-leaves/01-1-E9Ut3vIHHFMSkQWlkOy1Zw.jpeg)
+![A blue butterfly wing among dried leaves and red petals](/writing/images/she-leaves/01-1-E9Ut3vIHHFMSkQWlkOy1Zw.jpeg)
 
 * * *
 

@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Night", "Imagery", "Darkness", "On A Pale Horse"]
 medium_url: https://medium.com/@rozmadder/night-eef36eb67fe0
 ---
 
-![](/writing/images/night/01-1-eDYDFI7GEoZvRxPdAXUT1g.jpeg)
+![Painting of a pale horse's head with a flowing mane](/writing/images/night/01-1-eDYDFI7GEoZvRxPdAXUT1g.jpeg)
 
 * * *
 

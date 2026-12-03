@@ -7,7 +7,7 @@ medium_tags: ["Love", "Physiology", "Humanism", "Poetry", "Resistance Poetry"]
 medium_url: https://medium.com/@rozmadder/hoomanz-36d90f8ce7ee
 ---
 
-![](/writing/images/hoomanz/01-1-14LXXRuumMKYOUmk2KSt_w.jpeg)
+![Blue and red flames seen through a black wire mesh screen](/writing/images/hoomanz/01-1-14LXXRuumMKYOUmk2KSt_w.jpeg)
 
 * * *
 

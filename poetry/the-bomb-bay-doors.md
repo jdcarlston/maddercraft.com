@@ -7,7 +7,7 @@ medium_tags: ["Syria", "War", "Poem", "Fighting", "Bomber"]
 medium_url: https://medium.com/@rozmadder/the-bomb-bay-doors-ad1c21c18b72
 ---
 
-![](/writing/images/the-bomb-bay-doors/01-0-CQQzkpPf3e_QqMWt.jpg)
+![Rows of painted bomb symbols on the side of an aircraft](/writing/images/the-bomb-bay-doors/01-0-CQQzkpPf3e_QqMWt.jpg)
 
 * * *
 

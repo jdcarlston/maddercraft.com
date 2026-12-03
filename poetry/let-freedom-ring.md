@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/let-freedom-ring-fc0388e261b9
 ---
 
-![](/writing/images/let-freedom-ring/01-1-H2kxfl1yrrRfcSKrlcTRVQ.jpeg)
+![A calm lake reflecting blue sky and bare trees in early spring](/writing/images/let-freedom-ring/01-1-H2kxfl1yrrRfcSKrlcTRVQ.jpeg)
 
 * * *
 

@@ -13,7 +13,7 @@ i asked if they had any scotch bonnet peppers because i’ve had a hard time fin
 
 And the beautiful woman looked at me and said “of course” with her earthy voice and trotted back to the kitchen, came back with three delicate peppers gently wrapped like treasure in a napkin.
 
-![](/writing/images/flavor-implosion/01-0-OdNKsKNWfAfxZDpu.jpg)
+![Three habanero peppers in red, orange and yellow-green](/writing/images/flavor-implosion/01-0-OdNKsKNWfAfxZDpu.jpg)
 
 i stuffed them in my sunglasses case and transported them all the way to the [Chapel of Sacred Mirrors (CoSM)](https://www.cosm.org/) where I met my initiate friends from the mystery school. I can’t talk about what happened after we left the chapel. I took a vow, but in part because I have no words that would describe it.
 

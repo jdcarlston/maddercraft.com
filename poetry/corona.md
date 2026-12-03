@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/corona-dc41106d4976
 ---
 
-![](/writing/images/corona/01-1-ojaHft7RxPLqnxy8BLpmEQ.jpeg)
+![Bottles of cough syrup and cold medicine on a shelf](/writing/images/corona/01-1-ojaHft7RxPLqnxy8BLpmEQ.jpeg)
 
 * * *
 

@@ -23,7 +23,7 @@ Throat
 
 * * *
 
-![](/writing/images/sushi-eating-beatniks/02-1-DO595UZDALLw0VLbCKbV0A.jpeg)
+![A sushi roll topped with avocado and eel on a long white plate](/writing/images/sushi-eating-beatniks/02-1-DO595UZDALLw0VLbCKbV0A.jpeg)
 
 ## 04/2019
 

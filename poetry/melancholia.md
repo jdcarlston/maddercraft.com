@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/melancholia-115c19cf89fa
 ---
 
-![](/writing/images/melancholia/01-1-Np4n6gyVErg4BCGzLd-l9A.jpeg)
+![Painting of a pale robed figure with a staff standing over a kneeling red-haired woman](/writing/images/melancholia/01-1-Np4n6gyVErg4BCGzLd-l9A.jpeg)
 
 * * *
 
@@ -75,4 +75,4 @@ at the wild wolf moon
 *Amongst each god*
 *Broken and forgot*
 
-![](/writing/images/melancholia/02-1-fWHONVUczs1iXShHsglLrg.jpeg)
+![Dark painting of figures falling through shadow, with glowing red eyes above](/writing/images/melancholia/02-1-fWHONVUczs1iXShHsglLrg.jpeg)

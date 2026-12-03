@@ -7,7 +7,7 @@ medium_tags: ["Soup", "Stew", "Cooking", "Poem"]
 medium_url: https://medium.com/@rozmadder/soup-e8a64d8b24ba
 ---
 
-![](/writing/images/soup/01-0-vOId6ZS4TFIbfGEv.jpg)
+![A bowl of soup with a slice of bread](/writing/images/soup/01-0-vOId6ZS4TFIbfGEv.jpg)
 
 * * *
 

@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/driving-in-onions-5bf249006983
 ---
 
-![](/writing/images/driving-in-onions/01-1-rVn_hYP2F-Ua7DDCdFYntA.jpeg)
+![Open farm fields and dry grass under a wide, cloudy sky](/writing/images/driving-in-onions/01-1-rVn_hYP2F-Ua7DDCdFYntA.jpeg)
 
 * * *
 

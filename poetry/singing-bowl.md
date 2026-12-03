@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/singing-bowl-a0badd930141
 ---
 
-![](/writing/images/singing-bowl/01-1-jqfHQmPOl055t22wXRbxag.jpeg)
+![A brass singing bowl with a wooden striker](/writing/images/singing-bowl/01-1-jqfHQmPOl055t22wXRbxag.jpeg)
 
 * * *
 

@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/night-on-the-town-c8757459c617
 ---
 
-![](/writing/images/night-on-the-town/01-1-ZmQn-DOXn4kdqJ3H4lfTIQ.jpeg)
+![A dim hotel room looking out at city skyscrapers at night](/writing/images/night-on-the-town/01-1-ZmQn-DOXn4kdqJ3H4lfTIQ.jpeg)
 
 * * *
 

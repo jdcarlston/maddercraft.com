@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Autumn", "Hot Springs", "Changing Seasons", "Road Trip"
 medium_url: https://medium.com/@rozmadder/cold-hot-spring-fall-b638c7b77cbf
 ---
 
-![](/writing/images/cold-hot-spring-fall/01-1-llFvx3O5ZkJOrAyq1AvZew.jpeg)
+![People soaking in a steaming hot spring under a bright, hazy sun](/writing/images/cold-hot-spring-fall/01-1-llFvx3O5ZkJOrAyq1AvZew.jpeg)
 
 * * *
 

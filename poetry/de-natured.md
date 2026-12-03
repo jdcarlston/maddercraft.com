@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Space", "Size", "Life On Earth"]
 medium_url: https://medium.com/@rozmadder/de-natured-9ec5058f5178
 ---
 
-![](/writing/images/de-natured/01-0-SF8JdTX-YxDRKBAb.jpg)
+![A giant water bug resting on a green leaf](/writing/images/de-natured/01-0-SF8JdTX-YxDRKBAb.jpg)
 
 The heart of an insect once beat so
 
@@ -59,4 +59,4 @@ In a rambling-rumbling ocean
 
 Of brightly flickering sparks
 
-![](/writing/images/de-natured/02-1-3vrRNHMut3-4swmg-hFiGQ.jpeg)
+![A dense field of stars in deep space](/writing/images/de-natured/02-1-3vrRNHMut3-4swmg-hFiGQ.jpeg)

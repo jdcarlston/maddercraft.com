@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Divination", "Imperfection", "Predictions"]
 medium_url: https://medium.com/@rozmadder/bones-efb475d9284b
 ---
 
-![](/writing/images/bones/01-0-1GGCe9L9dhNI9LIU.jpg)
+![Old bone dice spilling out of a leather cup](/writing/images/bones/01-0-1GGCe9L9dhNI9LIU.jpg)
 
 * * *
 

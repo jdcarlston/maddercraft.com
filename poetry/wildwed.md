@@ -7,7 +7,7 @@ medium_tags: ["Wedding Ceremony", "Marriage", "Black Rock City", "Magic", "Peak 
 medium_url: https://medium.com/@rozmadder/wildwed-4a9709051f76
 ---
 
-![](/writing/images/wildwed/01-1-Nci7hyluDTESC9m---yq8Q.jpeg)
+![An old engraving, The Marriage of the Sun and Moon, showing a sun and crescent moon joined inside a circle](/writing/images/wildwed/01-1-Nci7hyluDTESC9m---yq8Q.jpeg)
 
 * * *
 
@@ -77,4 +77,4 @@ quite the lover that
 
 * * *
 
-![](/writing/images/wildwed/02-1-wzCtNCWF86sHNghfk5UWIA.gif)
+![The word MAGIC in glowing purple letters on a dark lawn](/writing/images/wildwed/02-1-wzCtNCWF86sHNghfk5UWIA.gif)

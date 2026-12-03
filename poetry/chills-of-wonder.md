@@ -6,7 +6,7 @@ sorted_by: title prefix
 medium_url: https://medium.com/@rozmadder/chills-of-wonder-ba75bc0ae1d3
 ---
 
-![](/writing/images/chills-of-wonder/01-1-TR4PbfSezmMuDx043OuyKw.jpeg)
+![Ink and watercolor landscape of a cabin and trees above a lake, with a large yellow sun reflected in the water](/writing/images/chills-of-wonder/01-1-TR4PbfSezmMuDx043OuyKw.jpeg)
 
 * * *
 

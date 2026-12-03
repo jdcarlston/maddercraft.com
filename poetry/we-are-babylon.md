@@ -7,7 +7,7 @@ medium_tags: ["Babylon", "Post Truth", "American Dream", "Build Bridges Not Wall
 medium_url: https://medium.com/@rozmadder/we-are-babylon-3ebf8641716
 ---
 
-![](/writing/images/we-are-babylon/01-0-AcPp0lDn0g9vdVIM.jpg)
+![Looking up at the sharp concrete point of a modern building against blue sky](/writing/images/we-are-babylon/01-0-AcPp0lDn0g9vdVIM.jpg)
 
 The tower is falling
 The ground hollowed out

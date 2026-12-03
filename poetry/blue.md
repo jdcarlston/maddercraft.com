@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Erotica", "Sensation", "Cunnilingus", "Fingering"]
 medium_url: https://medium.com/@rozmadder/the-blue-7270fad34f94
 ---
 
-![](/writing/images/blue/01-0-9Gaf92PcM5QXKW6S.jpg)
+![Rippling folds of deep blue silk](/writing/images/blue/01-0-9Gaf92PcM5QXKW6S.jpg)
 
 * * *
 

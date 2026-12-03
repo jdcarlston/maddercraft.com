@@ -7,7 +7,7 @@ medium_tags: ["Grandmother", "Heritage", "Family", "Feminism", "Freethinker"]
 medium_url: https://medium.com/@rozmadder/clover-honey-79d43f13757e
 ---
 
-![](/writing/images/clover-honey/01-1-zcofYOpeXPpYMXhFH_NCXA.jpeg)
+![Watercolor of a sleeping person with curly blond hair under a striped blanket](/writing/images/clover-honey/01-1-zcofYOpeXPpYMXhFH_NCXA.jpeg)
 
 * * *
 

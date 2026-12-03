@@ -7,7 +7,7 @@ medium_tags: ["Refugees", "Cologne", "Long Distance", "Humanity", "Dome Cathedra
 medium_url: https://medium.com/@rozmadder/i-miss-you-zico-8e913995ef1
 ---
 
-![](/writing/images/i-miss-you-says-zico/01-1-zNsg2VX7X1j0yYrF7_UUrw.jpeg)
+![Looking up at a steel lattice tower and canopy lit at night](/writing/images/i-miss-you-says-zico/01-1-zNsg2VX7X1j0yYrF7_UUrw.jpeg)
 
 * * *
 

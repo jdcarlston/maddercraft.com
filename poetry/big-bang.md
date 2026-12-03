@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Reality", "Eternity", "Big Bang", "Determinism"]
 medium_url: https://medium.com/@rozmadder/i-didnt-believe-762bac5f9dc2
 ---
 
-![](/writing/images/big-bang/01-0-SoKSMwhoNzKEbNpv.png)
+![A radiating blue mandala pattern, like light exploding out from a center](/writing/images/big-bang/01-0-SoKSMwhoNzKEbNpv.png)
 
 I don’t believe.
 

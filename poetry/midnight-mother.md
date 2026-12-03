@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Motherhood", "Loneliness", "Goddess", "Worship"]
 medium_url: https://medium.com/@rozmadder/midnight-mother-f9caeb79f29b
 ---
 
-![](/writing/images/midnight-mother/01-0-HDoh6l7izcEBjiUx.jpg)
+![Silhouette of a person with many arms raised in a circle, framed by a large metal tube with a lake behind](/writing/images/midnight-mother/01-0-HDoh6l7izcEBjiUx.jpg)
 
 * * *
 

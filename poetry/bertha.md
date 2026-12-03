@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Old Age", "Mother Earth", "Buses"]
 medium_url: https://medium.com/@rozmadder/bertha-62163d1b4845
 ---
 
-![](/writing/images/bertha/01-1-TSFF-bhyMAzKZGArhkwdRA.jpeg)
+![An old yellow school bus and a weathered bus parked in a desert yard under cloudy skies](/writing/images/bertha/01-1-TSFF-bhyMAzKZGArhkwdRA.jpeg)
 
 * * *
 
@@ -144,4 +144,4 @@ Humming to sleep, harmonizing with
 
 * * *
 
-![](/writing/images/bertha/02-1-mnk2HjnUSWI8FrvaDNCeNQ.jpeg)
+![Aerial view of orange and rust-colored mineral rock in the desert](/writing/images/bertha/02-1-mnk2HjnUSWI8FrvaDNCeNQ.jpeg)

@@ -7,7 +7,7 @@ medium_tags: ["Life Lessons", "Hurricane", "Disaster Response", "Storms"]
 medium_url: https://medium.com/@rozmadder/she-dreams-of-disaster-58ec4f965bb9
 ---
 
-![](/writing/images/she-dreams-of-disaster/01-0-dPlVDL84gs5Shfnp.jpg)
+![Satellite view of a spiral storm swirling near Iceland](/writing/images/she-dreams-of-disaster/01-0-dPlVDL84gs5Shfnp.jpg)
 
 * * *
 

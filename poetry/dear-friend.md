@@ -7,7 +7,7 @@ medium_tags: ["Death Poetry", "Making Friends", "Samsara", "Silent Vadya", "Veda
 medium_url: https://medium.com/@rozmadder/dear-friend-d543104e06e5
 ---
 
-![](/writing/images/dear-friend/01-1-yVwvFDl3EOFRKGE_piCmfg.jpeg)
+![The Mandelbrot set fractal, black against blue with glowing edges](/writing/images/dear-friend/01-1-yVwvFDl3EOFRKGE_piCmfg.jpeg)
 
 * * *
 

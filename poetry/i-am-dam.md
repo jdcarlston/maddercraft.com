@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/i-am-dam-e25af89c00ad
 ---
 
-![](/writing/images/i-am-dam/01-1-vSdtiPBBqcX-JA_YI3VrYg.jpeg)
+![An Amsterdam canal at night with lights reflected in the water](/writing/images/i-am-dam/01-1-vSdtiPBBqcX-JA_YI3VrYg.jpeg)
 
 * * *
 

@@ -7,7 +7,7 @@ medium_tags: ["Truth", "Science", "Observation", "Lies"]
 medium_url: https://medium.com/@rozmadder/truth-8350f4719a59
 ---
 
-![](/writing/images/truth/01-0-P2SWv-llFByup2V8.jpg)
+![Sunlight streaming through tall redwood trees](/writing/images/truth/01-0-P2SWv-llFByup2V8.jpg)
 
 * * *
 

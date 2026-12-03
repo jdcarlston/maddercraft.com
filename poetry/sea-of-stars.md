@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/sea-of-stars-d3518c374776
 ---
 
-![](/writing/images/sea-of-stars/01-1-V-2GzGD_srmCwOAz5nomcQ.jpeg)
+![A glowing lantern hanging in a window above city lights at night](/writing/images/sea-of-stars/01-1-V-2GzGD_srmCwOAz5nomcQ.jpeg)
 
 * * *
 

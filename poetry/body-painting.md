@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/body-painting-d36db970e05b
 ---
 
-![](/writing/images/body-painting/01-1-r-dWhKQJ6kZxpnu2Uym72g.jpeg)
+![A woman with colored light projected across her shoulders and chest in fiery reds and oranges](/writing/images/body-painting/01-1-r-dWhKQJ6kZxpnu2Uym72g.jpeg)
 
 * * *
 

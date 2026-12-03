@@ -7,7 +7,7 @@ medium_tags: ["Life", "Going Out Of Business", "Survival", "Overdrawn", "Failure
 medium_url: https://medium.com/@rozmadder/goob-36e25a1ac70
 ---
 
-![](/writing/images/goob/01-0-fWQFwfSQxosrQJk6.jpg)
+![A closed shop front with Sale, Everything Must Go painted on the window](/writing/images/goob/01-0-fWQFwfSQxosrQJk6.jpg)
 
 * * *
 

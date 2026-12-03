@@ -7,7 +7,7 @@ medium_tags: ["Cockfight", "Trumpsters", "Toxic Masculinity", "Post Truth Americ
 medium_url: https://medium.com/@rozmadder/bantam-cocks-3ffab5ac32b2
 ---
 
-![](/writing/images/bantam-cocks/01-0-ehYWVOJkaNflWS6k.jpg)
+![Two roosters fighting in a dirt yard while young men crouch and watch](/writing/images/bantam-cocks/01-0-ehYWVOJkaNflWS6k.jpg)
 
 * * *
 

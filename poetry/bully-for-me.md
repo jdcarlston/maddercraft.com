@@ -7,7 +7,7 @@ medium_tags: ["Abuse", "Consent", "PTSD", "Bully For Me", "Shadow Work"]
 medium_url: https://medium.com/@rozmadder/bully-for-me-9c7f6664c038
 ---
 
-![](/writing/images/bully-for-me/01-1-D2a1ZkGwPRiZtSuu0yHksw.jpeg)
+![Watercolor of a face with bruise-like purple, red and blue marks around the eye and cheek](/writing/images/bully-for-me/01-1-D2a1ZkGwPRiZtSuu0yHksw.jpeg)
 
 * * *
 
@@ -834,7 +834,7 @@ I’msorryIloveyouPleaseforgivemeThankyou
 
 * * *
 
-![](/writing/images/bully-for-me/02-0-_5_WjJayx8fnYPVq.jpg)
+![A man in a theater costume wearing donkey ears](/writing/images/bully-for-me/02-0-_5_WjJayx8fnYPVq.jpg)
 
 *04/2019*
 *History and what I saw, rewrit with new perspective.*

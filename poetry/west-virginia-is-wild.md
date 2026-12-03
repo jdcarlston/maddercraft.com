@@ -8,7 +8,7 @@ medium_tags: ["West Virginia", "Poetry", "Dreaming", "Thelema", "God"]
 medium_url: https://medium.com/@rozmadder/west-virginia-is-wild-914a95d2087d
 ---
 
-![](/writing/images/west-virginia-is-wild/01-1-vUrqHOHtwi0bzDGlfx819A.jpeg)
+![A pond at dusk reflecting the lights of houses through the trees](/writing/images/west-virginia-is-wild/01-1-vUrqHOHtwi0bzDGlfx819A.jpeg)
 
 * * *
 

@@ -47,4 +47,4 @@ future flight
 
 *08/2020*
 
-![](/writing/images/witching/01-1-jpVPk0vaDwV2TXMVk_IfUQ.jpeg)
+![A lit candle wrapped in red cord, set in dry grass at night](/writing/images/witching/01-1-jpVPk0vaDwV2TXMVk_IfUQ.jpeg)

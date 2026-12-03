@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/dove-e8e552dbe8f4
 ---
 
-![](/writing/images/dove/01-1-HiZjZKtoYM5lv7Kux8ZnBQ.jpeg)
+![A white dove taking flight over a field of daisies](/writing/images/dove/01-1-HiZjZKtoYM5lv7Kux8ZnBQ.jpeg)
 
 * * *
 

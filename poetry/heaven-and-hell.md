@@ -7,7 +7,7 @@ medium_tags: ["Erotica", "Kink", "Poetry", "Worship", "Religion"]
 medium_url: https://medium.com/@rozmadder/heaven-and-hell-3ea214e90faa
 ---
 
-![](/writing/images/heaven-and-hell/01-1-4u6KuTQ1byhIpcEwqrr3RQ.jpeg)
+![A Gothic cathedral nave with tall stained-glass windows](/writing/images/heaven-and-hell/01-1-4u6KuTQ1byhIpcEwqrr3RQ.jpeg)
 
 * * *
 

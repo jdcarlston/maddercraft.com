@@ -81,4 +81,4 @@ Reducing suffering, expressing authentic truth, building community, in-person. 
 
 There’s a vision of this that I want to build. I can help others get where they want to go, but following this thread upon it’s circuitous path, ultimately is my life’s work.
 
-![](/writing/images/what-i-care-about/03-1-s-KK_LIct2NqHotXWLMI7Q.jpeg)
+![Two women smiling close together in a selfie at night](/writing/images/what-i-care-about/03-1-s-KK_LIct2NqHotXWLMI7Q.jpeg)

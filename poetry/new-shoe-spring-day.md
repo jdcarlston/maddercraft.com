@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Love", "42", "Birthday", "Spring"]
 medium_url: https://medium.com/@rozmadder/new-shoe-spring-day-11c01870fd2d
 ---
 
-![](/writing/images/new-shoe-spring-day/01-1-PoxWnIgUrhv_qvJEOkG3-Q.jpeg)
+![A green hillside trail with yellow wildflowers under a cloudy sky](/writing/images/new-shoe-spring-day/01-1-PoxWnIgUrhv_qvJEOkG3-Q.jpeg)
 
 * * *
 
@@ -41,4 +41,4 @@ On my 42nd birthday
 
 *05/2018*
 
-![](/writing/images/new-shoe-spring-day/02-1--SPQVnmVCi_g3E_XjXlwLg.jpeg)
+![A scraped, bloody blister on the back of a heel](/writing/images/new-shoe-spring-day/02-1--SPQVnmVCi_g3E_XjXlwLg.jpeg)

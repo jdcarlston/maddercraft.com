@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/scrying-179ab042f50
 ---
 
-![](/writing/images/scrying/01-1-5F73TrhXLz6iBmhIOkZ3tA.jpeg)
+![A melted black candle burning in a blue saucer on a windowsill](/writing/images/scrying/01-1-5F73TrhXLz6iBmhIOkZ3tA.jpeg)
 
 * * *
 

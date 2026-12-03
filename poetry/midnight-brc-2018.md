@@ -9,7 +9,7 @@ medium_url: https://medium.com/@rozmadder/midnight-brc-2018-dfdd9ca33eaa
 
 *A Tribute to Sappho’s Midnight and The Man*
 
-![](/writing/images/midnight-brc-2018/01-1-5Fpl5-z4nZN5kMDZUAzVIw.jpeg)
+![Fireworks bursting over a crowd at night in the desert](/writing/images/midnight-brc-2018/01-1-5Fpl5-z4nZN5kMDZUAzVIw.jpeg)
 
 * * *
 

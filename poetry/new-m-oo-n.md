@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/new-m-oo-n-2a52c084e044
 ---
 
-![](/writing/images/new-m-oo-n/01-1-O83HSBCwEH6UZhiOeGuxqg.jpeg)
+![Watercolor of a starry night sky in purple, red, yellow and green](/writing/images/new-m-oo-n/01-1-O83HSBCwEH6UZhiOeGuxqg.jpeg)
 
 * * *
 
@@ -33,7 +33,7 @@ in side loose hands
 !(Un)\*done with you
 This! m.BoDied
 
-![](/writing/images/new-m-oo-n/02-1-8byK1adzkXomKUQw2q_JIg.jpeg)
+![A few faint lights in near-total darkness](/writing/images/new-m-oo-n/02-1-8byK1adzkXomKUQw2q_JIg.jpeg)
 
 * * *
 

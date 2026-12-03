@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Waverunning", "Passion", "Intensity"]
 medium_url: https://medium.com/@rozmadder/waverunner-adfc3f9c3a3a
 ---
 
-![](/writing/images/waverunner/01-0-Idh5HMt1vA3bez4-.png)
+![Dark ocean waves under a stormy sky](/writing/images/waverunner/01-0-Idh5HMt1vA3bez4-.png)
 
 * * *
 

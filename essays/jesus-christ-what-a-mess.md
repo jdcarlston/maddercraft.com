@@ -17,7 +17,7 @@ This stained history is me. And I feel my teeth gnash and heart fire. Relive wh
 
 Embrace it all. Calm all fear. Nourish your senses.
 
-![](/writing/images/jesus-christ-what-a-mess/01-0-kIMtEezkBk7MMZpQ.jpg)
+![The gilded interior of an ornate church, with gold walls and ceiling](/writing/images/jesus-christ-what-a-mess/01-0-kIMtEezkBk7MMZpQ.jpg)
 
 I opened my eyes to see this [cathedral](https://www.atlasobscura.com/places/iglesia-de-la-compania-de-jesus). That gold was used, in part, to adorn this baroque cathedral that aggrandizes the glory of Jesus Christ. What a spectacle!
 
@@ -47,11 +47,11 @@ All for thou. All in thy name.
 
 I Love You.
 
-![](/writing/images/jesus-christ-what-a-mess/03-0-rEHh3Cf8DcdmIKL.jpg)
+![Bronze sculpture of Jesus as a homeless man sleeping under a blanket on a park bench](/writing/images/jesus-christ-what-a-mess/03-0-rEHh3Cf8DcdmIKL.jpg)
 
-![](/writing/images/jesus-christ-what-a-mess/04-0-JnpqxMUGb5SLZyD0.jpg)
+![Close-up of the sculpture's bronze feet, showing the nail wounds](/writing/images/jesus-christ-what-a-mess/04-0-JnpqxMUGb5SLZyD0.jpg)
 
-![](/writing/images/jesus-christ-what-a-mess/05-0-41YXuFwLUeLW4Pb8.jpg)
+![A gilded church altar and dome covered in gold](/writing/images/jesus-christ-what-a-mess/05-0-41YXuFwLUeLW4Pb8.jpg)
 
 * * *
 

@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Music", "Dance", "Party"]
 medium_url: https://medium.com/@rozmadder/play-on-901e8b6bf977
 ---
 
-![](/writing/images/play-on/01-0-H0kb9W1lKqFFySEn.jpg)
+![A crowded nightclub lit blue, seen from behind the DJ booth](/writing/images/play-on/01-0-H0kb9W1lKqFFySEn.jpg)
 
 * * *
 

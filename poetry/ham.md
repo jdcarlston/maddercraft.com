@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Ham Radio", "Soul Search"]
 medium_url: https://medium.com/@rozmadder/ham-6e508d7e095f
 ---
 
-![](/writing/images/ham/01-0-_jYTVVtBXmJsJjR9.jpg)
+![Close-up of a ham radio's dials and glowing frequency display](/writing/images/ham/01-0-_jYTVVtBXmJsJjR9.jpg)
 
 * * *
 

@@ -41,4 +41,4 @@ joy
 
 *03042024*
 
-![](/writing/images/merry-go-round/02-0-xQHJnBfE9gHYKmZB.jpg)
+![A black cross above a circle, an old alchemical symbol](/writing/images/merry-go-round/02-0-xQHJnBfE9gHYKmZB.jpg)

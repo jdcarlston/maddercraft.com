@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/ban-she-acc181df855f
 ---
 
-![](/writing/images/ban-she/01-1-umz7qyNPP0cdkwwTlmyEzA.jpeg)
+![A dim room lit with colored stage lights, with a pink beanbag and a black puzzle-piece table](/writing/images/ban-she/01-1-umz7qyNPP0cdkwwTlmyEzA.jpeg)
 
 * * *
 

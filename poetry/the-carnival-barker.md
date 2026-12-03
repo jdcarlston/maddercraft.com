@@ -7,7 +7,7 @@ medium_tags: ["Life", "Resistance Poetry", "Poetry", "Carnival", "Greatest Show 
 medium_url: https://medium.com/@rozmadder/the-carnival-barker-fe644e2e148f
 ---
 
-![](/writing/images/the-carnival-barker/01-0-vNZ41mFVIfoZOJUL.jpg)
+![A carnival midway at sunset with a ticket booth, rides and a big tent](/writing/images/the-carnival-barker/01-0-vNZ41mFVIfoZOJUL.jpg)
 
 * * *
 

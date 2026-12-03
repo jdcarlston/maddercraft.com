@@ -7,7 +7,7 @@ medium_tags: ["Heartbreak", "Awareness", "Joy", "Meditation", "Open Hearted"]
 medium_url: https://medium.com/@rozmadder/let-my-heart-break-53f62e5f7c46
 ---
 
-![](/writing/images/let-my-heart-break/01-1-3FJ90rXzuWadz1_hgorFdA.jpeg)
+![Illustration of a colorful heart split by a lightning bolt, bursting with sparkles](/writing/images/let-my-heart-break/01-1-3FJ90rXzuWadz1_hgorFdA.jpeg)
 
 * * *
 

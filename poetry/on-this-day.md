@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/on-this-day-2605337a29e3
 ---
 
-![](/writing/images/on-this-day/01-1-tRnDY6Nj51SIRCr4_KBnMQ.jpeg)
+![Pine trees and red cliffs below mountains on a partly cloudy day](/writing/images/on-this-day/01-1-tRnDY6Nj51SIRCr4_KBnMQ.jpeg)
 
 * * *
 

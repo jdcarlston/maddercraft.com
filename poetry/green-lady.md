@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Sensuality", "Goddess", "Erotica", "Environmentalism"]
 medium_url: https://medium.com/@rozmadder/green-lady-6561530e513a
 ---
 
-![](/writing/images/green-lady/01-1-Pp7IQ-QuHGVeOkS_DDW_-w.jpeg)
+![A classical statue of a woman beneath a spreading tree in a green garden](/writing/images/green-lady/01-1-Pp7IQ-QuHGVeOkS_DDW_-w.jpeg)
 
 * * *
 

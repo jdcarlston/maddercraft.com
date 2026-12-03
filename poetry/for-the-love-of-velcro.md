@@ -7,7 +7,7 @@ medium_tags: ["Velcro", "New Age Materials", "Outer Space", "Poetry", "Astronaut
 medium_url: https://medium.com/@rozmadder/for-the-love-of-velcro-b72fddecc6bd
 ---
 
-![](/writing/images/for-the-love-of-velcro/01-0-aLPA65smT_9kGkOE.jpg)
+![An astronaut on a spacewalk with Earth behind](/writing/images/for-the-love-of-velcro/01-0-aLPA65smT_9kGkOE.jpg)
 
 * * *
 

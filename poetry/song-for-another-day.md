@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Song And Dance", "Love", "Life"]
 medium_url: https://medium.com/@rozmadder/song-for-another-day-89d4ae3b0fc6
 ---
 
-![](/writing/images/song-for-another-day/01-0-RVhqfWRPW6QSVFAk.jpg)
+![Black-and-white photo of a couple dancing on stage, the woman in a full gown, beside a guitarist singing](/writing/images/song-for-another-day/01-0-RVhqfWRPW6QSVFAk.jpg)
 
 * * *
 

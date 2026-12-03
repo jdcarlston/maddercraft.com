@@ -7,7 +7,7 @@ medium_tags: ["Poem", "Loneliness", "Whale Song"]
 medium_url: https://medium.com/@rozmadder/whale-song-b1be1a2c483a
 ---
 
-![](/writing/images/whale-song/01-0-F542gV928SC0_Grh.jpg)
+![A humpback whale swimming underwater](/writing/images/whale-song/01-0-F542gV928SC0_Grh.jpg)
 
 * * *
 

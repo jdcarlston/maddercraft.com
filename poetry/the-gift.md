@@ -19,7 +19,7 @@ medium_url: https://medium.com/@rozmadder/the-present-moment-or-generations-of-t
 
 * * *
 
-![](/writing/images/the-gift/01-0-TYISGDNn_EcnTxJZ.jpg)
+![Lit candles beside a wrapped gift and a card](/writing/images/the-gift/01-0-TYISGDNn_EcnTxJZ.jpg)
 
 * * *
 

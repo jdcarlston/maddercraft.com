@@ -7,7 +7,7 @@ medium_tags: ["Data Science", "Socioeconomics", "Poetry", "Mathematics", "Deciph
 medium_url: https://medium.com/@rozmadder/reduction-fddb5cb7a136
 ---
 
-![](/writing/images/reduction/01-1-7wsUSUtmw4KXG2eJhgXYTg.jpeg)
+![A desk covered with open binders, notes, glasses and a coffee mug](/writing/images/reduction/01-1-7wsUSUtmw4KXG2eJhgXYTg.jpeg)
 
 * * *
 

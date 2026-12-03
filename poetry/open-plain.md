@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/open-plain-15aaa34ec932
 ---
 
-![](/writing/images/open-plain/01-1-bNUzRYh0cELBoUKx-96Iww.jpeg)
+![Watercolor of a winding river through green and autumn hills under a cloudy sky](/writing/images/open-plain/01-1-bNUzRYh0cELBoUKx-96Iww.jpeg)
 
 * * *
 

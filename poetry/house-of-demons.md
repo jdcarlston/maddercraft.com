@@ -7,7 +7,7 @@ medium_tags: ["Poetry", "Abuse Recovery", "Demonology", "Self Acceptance", "Shad
 medium_url: https://medium.com/@rozmadder/house-of-demons-1ca312e3abf6
 ---
 
-![](/writing/images/house-of-demons/01-1-nqZy2-hE1aJiLjNu-bZUIw.jpeg)
+![Painting of a dark winged figure rising through flames](/writing/images/house-of-demons/01-1-nqZy2-hE1aJiLjNu-bZUIw.jpeg)
 
 * * *
 

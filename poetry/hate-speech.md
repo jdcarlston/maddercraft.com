@@ -11,7 +11,7 @@ medium_url: https://medium.com/@rozmadder/hate-speech-7fc41532a113
 
 * * *
 
-![](/writing/images/hate-speech/01-0-b8AIG1zcAz5-lUCd.jpg)
+![Riot police in helmets and face shields standing in a line](/writing/images/hate-speech/01-0-b8AIG1zcAz5-lUCd.jpg)
 
 * * *
 

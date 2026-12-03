@@ -6,7 +6,7 @@ sorted_by: guess
 medium_url: https://medium.com/@rozmadder/erotica-ef9c26b3a6d8
 ---
 
-![](/writing/images/erotica/01-1-leT_eyamyzbsmMehRDcOmA.png)
+![A blurred figure in a dark dress under red light](/writing/images/erotica/01-1-leT_eyamyzbsmMehRDcOmA.png)
 
 * * *
 

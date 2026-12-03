@@ -39,4 +39,4 @@ i keep breathin'
 
 *202009*
 
-![](/writing/images/everything-s-fine/01-1-Efli4_LwNLZV6D5VRiqwpA.jpeg)
+![The This Is Fine comic, a dog in a hat sipping coffee in a burning room](/writing/images/everything-s-fine/01-1-Efli4_LwNLZV6D5VRiqwpA.jpeg)

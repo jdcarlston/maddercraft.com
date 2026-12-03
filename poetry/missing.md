@@ -7,7 +7,7 @@ medium_tags: ["Poem", "Missing", "Aching"]
 medium_url: https://medium.com/@rozmadder/missing-4a180795ea0c
 ---
 
-![](/writing/images/missing/01-0-lprdk5S686ZJCKxL.jpg)
+![A dental X-ray of a full jaw of teeth](/writing/images/missing/01-0-lprdk5S686ZJCKxL.jpg)
 
 * * *
 
