@@ -2,6 +2,7 @@
       id           an address so a menu link can jump to it (/ritual/#ceremonies). Keep it if a menu item uses it.
       heading      its heading
       text         its words, in Markdown
+      textAsLabel  true to show the text as a small capitals label (like "Still growing") instead of a paragraph
       list         a two-column list of { name, note }
       textAfter    more words after the list
       ritualEvents true to show the list of ritual events (_data/ritual.yml)
@@ -11,7 +12,7 @@
   {%- if s.heading %}
   <h2>{{ s.heading }}</h2>
   {%- endif %}
-  {{ s.text | markdown | safe if s.text }}
+  {%- if s.text and s.textAsLabel %}<p class="label sections__label">{{ s.text | markdownInline | safe }}</p>{% else %}{{ s.text | markdown | safe if s.text }}{% endif %}
   {%- if s.list %}
   <ul class="list">
     {% for i in s.list %}<li><span>{{ i.name }}</span><span class="label label--small">{{ i.note }}</span></li>

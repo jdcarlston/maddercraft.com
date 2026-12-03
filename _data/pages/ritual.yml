@@ -20,7 +20,8 @@ sections:
   text: 'I teach ceremonial and chaos magickal practice, Hermetic Qabalah, and *the science of the subjective*: how attention, symbol and story shape what we experience, and how to use them to get more of what you want out of life.'
 - id: events
   heading: Events
-  text: 'Where I have held ritual and ceremony:'
+  text: 'Where I have held ritual and ceremony'
+  textAsLabel: true
   ritualEvents: true
 closingButtons:
 - text: Request a ceremony

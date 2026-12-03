@@ -13,7 +13,7 @@ eleventyComputed:
 <div class="wrap bio">
   <figure class="bio__photo">
     <img src="{{ '/assets/img/bio/portrait.jpg' | resized(900) }}" alt="{{ bio.photoAlt }}">
-    <figcaption class="label label--small">Photo by <a href="{{ modeling.credit.url }}">{{ modeling.credit.name }}</a></figcaption>
+    <figcaption class="bio__credit">{% set credit = modeling.credit %}{% include "photo-credit.njk" %}</figcaption>
   </figure>
   <div class="prose bio__text">
     {{ bio.text | markdown | safe }}
